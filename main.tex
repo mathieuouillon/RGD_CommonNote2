@@ -542,13 +542,89 @@ This functional form ensures positivity by construction and provides a physicall
 
 The pion selection cut is then defined as $\mu_{\Delta t}(p) \pm 3\sigma_{\Delta t}(p)$, keeping tracks within three standard deviations of the expected pion timing.
 
-The resulting cuts overlaid on the two-dimensional $\Delta t$ versus momentum distributions are shown in \cref{fig:deltat-vs-p-LD2} for the LD2 target. The comparison of the extracted mean and sigma parameters across all targets is shown in %\cref{}, demonstrating consistent timing behavior across the different nuclear targets.
+An example of the Gaussian fits to the $\Delta t$ projections in each momentum bin is shown in \cref{fig:pip-gaussian-fits-LD2} for $\pi^+$ candidates in the LD2 target. The extracted mean and standard deviation from each bin, together with the parameterized fits of \cref{eq:deltat-mean,eq:deltat-sigma}, are shown in \cref{fig:deltat-fit-results-LD2}.
+
+The resulting cuts overlaid on the two-dimensional $\Delta t$ versus momentum distributions are shown in \cref{fig:deltat-vs-p-LD2} for the LD2 target, and in \cref{fig:deltat-vs-p-CxC,fig:deltat-vs-p-Cu,fig:deltat-vs-p-Sn} for the C, Cu, and Sn targets, respectively.
+
+The comparison of the extracted mean and sigma parameters across all targets is shown in \cref{fig:deltat-comparison-mean,fig:deltat-comparison-sigma}, demonstrating consistent timing behavior across the different nuclear targets. The resulting $\mu_{\Delta t}(p) \pm 3\sigma_{\Delta t}(p)$ cut boundaries for all targets are compared in \cref{fig:deltat-comparison-fit}, confirming that the cuts are nearly identical across targets.
+
+The sector dependence of the $\Delta t$ parameters is examined in \cref{fig:deltat-sector-comparison-LD2}, showing the extracted mean and sigma for each of the six CLAS12 sectors separately for the LD2 target. The sector-by-sector $\pm3\sigma$ cut boundaries are compared in \cref{fig:deltat-sector-fit-LD2}. While small sector-to-sector variations are observed, the overall behavior is consistent, justifying the use of a single sector-averaged parameterization.
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/pip_gaussian_fits_LD2.pdf}
+  \caption{Gaussian fits to the $\Delta t$ projections in 30 momentum bins for $\pi^+$ candidates in the LD2 target. Each panel shows the $\Delta t$ distribution (black points) and the Gaussian fit (red curve) for a given momentum range, with the extracted mean $\mu$, standard deviation $\sigma$, and reduced $\chi^2$ indicated.}
+  \label{fig:pip-gaussian-fits-LD2}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/pion_delta_t_fit_results_LD2.pdf}
+  \caption{Momentum dependence of the extracted $\Delta t$ mean (top) and standard deviation (bottom) for $\pi^+$ (left) and $\pi^-$ (right) candidates in the LD2 target. The red curves show the parameterized fits of \cref{eq:deltat-mean,eq:deltat-sigma}.}
+  \label{fig:deltat-fit-results-LD2}
+\end{figure}
 
 \begin{figure}[hbt]
   \centering
   \includegraphics[width=400px]{images/pions/delta_t_cut/delta_t_vs_pion_momentum_LD2.pdf}
   \caption{Two-dimensional distribution of $\Delta t$ versus momentum for $\pi^+$ (left) and $\pi^-$ (right) candidates in the LD2 target with outbending polarity. The red solid line shows the fitted mean $\mu_{\Delta t}(p)$ and the red dashed lines indicate the $\pm3\sigma_{\Delta t}(p)$ cut boundaries.}
   \label{fig:deltat-vs-p-LD2}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=400px]{images/pions/delta_t_cut/delta_t_vs_pion_momentum_CxC.pdf}
+  \caption{Two-dimensional distribution of $\Delta t$ versus momentum for $\pi^+$ (left) and $\pi^-$ (right) candidates in the C target with outbending polarity.}
+  \label{fig:deltat-vs-p-CxC}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=400px]{images/pions/delta_t_cut/delta_t_vs_pion_momentum_Cu.pdf}
+  \caption{Two-dimensional distribution of $\Delta t$ versus momentum for $\pi^+$ (left) and $\pi^-$ (right) candidates in the Cu target with outbending polarity.}
+  \label{fig:deltat-vs-p-Cu}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=400px]{images/pions/delta_t_cut/delta_t_vs_pion_momentum_Sn.pdf}
+  \caption{Two-dimensional distribution of $\Delta t$ versus momentum for $\pi^+$ (left) and $\pi^-$ (right) candidates in the Sn target with outbending polarity.}
+  \label{fig:deltat-vs-p-Sn}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/delta_t_comparison_mean.pdf}
+  \caption{Comparison of the fitted $\Delta t$ mean $\mu_{\Delta t}(p)$ across all targets for $\pi^+$ (a) and $\pi^-$ (b). The solid curves show the second-order polynomial parameterization of \cref{eq:deltat-mean}.}
+  \label{fig:deltat-comparison-mean}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/delta_t_comparison_sigma.pdf}
+  \caption{Comparison of the fitted $\Delta t$ standard deviation $\sigma_{\Delta t}(p)$ across all targets for $\pi^+$ (a) and $\pi^-$ (b). The solid curves show the timing resolution parameterization of \cref{eq:deltat-sigma}.}
+  \label{fig:deltat-comparison-sigma}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/delta_t_comparison_fit.pdf}
+  \caption{Comparison of the $\mu_{\Delta t}(p) \pm 3\sigma_{\Delta t}(p)$ cut boundaries across all targets for $\pi^+$ (a) and $\pi^-$ (b). The solid lines show the mean and the dashed lines show the $\pm3\sigma$ boundaries.}
+  \label{fig:deltat-comparison-fit}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/delta_t_sector_comparison_LD2.pdf}
+  \caption{Sector-by-sector comparison of the extracted $\Delta t$ mean (top) and standard deviation (bottom) for $\pi^+$ (left) and $\pi^-$ (right) in the LD2 target.}
+  \label{fig:deltat-sector-comparison-LD2}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/delta_t_cut/delta_t_sector_fit_LD2.pdf}
+  \caption{Comparison of the sector-by-sector $\mu_{\Delta t}(p) \pm 3\sigma_{\Delta t}(p)$ cut boundaries for $\pi^+$ (a) and $\pi^-$ (b) in the LD2 target. The solid lines show the mean and the dashed lines show the $\pm3\sigma$ boundaries for each sector.}
+  \label{fig:deltat-sector-fit-LD2}
 \end{figure}
 
 \subsection{DC fiducial cuts}
