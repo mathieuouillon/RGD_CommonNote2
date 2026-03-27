@@ -627,6 +627,111 @@ The sector dependence of the $\Delta t$ parameters is examined in \cref{fig:delt
   \label{fig:deltat-sector-fit-LD2}
 \end{figure}
 
+\subsection{$V_z$ cuts}
+Vertex cuts along the beamline ($V_z$) are applied to pion candidates to ensure they originate from the target region and to suppress background from secondary interactions in the detector material. Unlike the electron $V_z$ cuts, the pion vertex distributions are fitted independently to account for differences in the $V_z$ shapes between electrons and pions.
+
+The $V_z$ distributions for the solid targets are fitted with double-sided Crystal Ball (DSCB) functions, which consist of a Gaussian core with power-law tails on both sides. For the CxC target, which exhibits a two-peak structure due to the upstream and downstream foils, the fit uses the sum of two DSCB functions. For the Cu and Sn solid targets, a single DSCB function is used. The fits are performed separately for $\pi^+$ and $\pi^-$ for each target.
+
+The cut ranges are defined as $\mu \pm 3\sigma$ of the fitted distribution, where $\mu$ and $\sigma$ are the mean and standard deviation of the Gaussian core. Exceptions are made for specific targets: the upper limit for CxC and Sn is set to 5~cm. For the LD2 target, no fit is performed; a fixed cut of $[-15, 5]$~cm is used to encompass the full target length. The resulting pion vertex cuts are summarized in \cref{tab:Vz-pion-cuts}.
+
+\begin{table}[htb]
+\centering
+\caption{Vertex cut ranges for pion candidates in outbending polarity.}
+\label{tab:Vz-pion-cuts}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Target} & \textbf{$\pi^+$ $V_z$ [cm]} & \textbf{$\pi^-$ $V_z$ [cm]} \\
+\hline
+LD2  & $[-15.0,\; 5.0]$   & $[-15.0,\; 5.0]$    \\
+\hline
+CxC  & $[-10.1,\; 5.0]$   & $[-5.4,\; 5.0]$     \\
+\hline
+Cu   & $[-9.8,\; -5.2]$   & $[-12.5,\; -4.9]$   \\
+\hline
+Sn   & $[-5.2,\; 0.1]$    & $[-7.3,\; -0.1]$    \\
+\hline
+\end{tabular}
+\end{table}
+
+\Cref{fig:pion-vz-cut-comparison} shows a comparison of the $V_z$ distributions for $\pi^+$ and $\pi^-$ before and after applying the cut, demonstrating the effective removal of out-of-target contributions. \Cref{fig:pion-vz-grid-OB} shows the $V_z$ distributions with the fitted DSCB functions for each target in the outbending configuration.
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/pion_vz_cut_comparison.pdf}
+  \caption{Comparison of the $V_z$ distributions for $\pi^+$ and $\pi^-$ before and after applying the $V_z$ cut. The vertical dashed lines indicate the cut boundaries for each target.}
+  \label{fig:pion-vz-cut-comparison}
+\end{figure}
+
+\begin{figure}[hbt]
+  \centering
+  \includegraphics[width=\textwidth]{images/pions/pion_vz_grid_OB.pdf}
+  \caption{$V_z$ distributions of pion candidates for each target in the outbending configuration, shown separately for $\pi^+$ and $\pi^-$. The fitted double-sided Crystal Ball functions are overlaid with the resulting cut boundaries.}
+  \label{fig:pion-vz-grid-OB}
+\end{figure}
+
+\subsection{$\Delta V_z$ cuts}
+An additional cut is applied on the difference in vertex $z$-position between the electron and the pion, $\Delta V_z = V_z(e^-) - V_z(\pi^\pm)$. This cut rejects pion candidates that do not originate from the same interaction vertex as the scattered electron, suppressing contributions from secondary interactions and accidental coincidences.
+
+The $\Delta V_z$ distribution is fitted with a Gaussian function for each target and pion charge separately. The fit is performed on the top 50\% of the peak to minimize sensitivity to the non-Gaussian tails of the distribution. The cut is then defined as $\mu \pm 3\sigma$, where $\mu$ and $\sigma$ are the mean and width of the fitted Gaussian. The resulting cut values are summarized in \cref{tab:delta-vz-cuts}. The fitted parameters are consistent across all targets, with $\pi^-$ distributions centered near zero and $\pi^+$ distributions exhibiting a systematic offset of approximately $-0.8$~cm. The widths are similar across targets, with $\sigma \approx 1.3$~cm for $\pi^-$ and $\sigma \approx 1.0$~cm for $\pi^+$.
+
+\begin{table}[htb]
+\centering
+\caption{$\Delta V_z$ cut values ($\mu \pm 3\sigma$) for pion candidates in outbending polarity.}
+\label{tab:delta-vz-cuts}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Target} & \textbf{Particle} & \textbf{$\mu$ [cm]} & \textbf{$\sigma$ [cm]} & \textbf{Cut range [cm]} \\
+\hline
+LD2 & $\pi^-$ & $0.18$  & $1.34$ & $[-3.85,\; 4.21]$ \\
+    & $\pi^+$ & $-0.85$ & $1.05$ & $[-3.99,\; 2.29]$ \\
+\hline
+C   & $\pi^-$ & $0.19$  & $1.33$ & $[-3.81,\; 4.19]$ \\
+    & $\pi^+$ & $-0.84$ & $1.05$ & $[-3.98,\; 2.30]$ \\
+\hline
+Cu  & $\pi^-$ & $0.20$  & $1.34$ & $[-3.82,\; 4.21]$ \\
+    & $\pi^+$ & $-0.85$ & $1.03$ & $[-3.95,\; 2.26]$ \\
+\hline
+Sn  & $\pi^-$ & $0.17$  & $1.26$ & $[-3.60,\; 3.94]$ \\
+    & $\pi^+$ & $-0.81$ & $1.04$ & $[-3.93,\; 2.30]$ \\
+\hline
+\end{tabular}
+\end{table}
+
+\Cref{fig:delta-vz-LD2,fig:delta-vz-CxC,fig:delta-vz-Cu,fig:delta-vz-Sn} show the $\Delta V_z$ distributions with the Gaussian fits and the resulting $\pm 3\sigma$ cut boundaries for each target.
+
+\begin{figure}[hbt]
+  \centering
+  \begin{subfigure}[b]{\textwidth}
+    \centering
+    \includegraphics[width=200pt]{images/pions/delta_vz_analysis_LD2.pdf}
+    \caption{LD$_2$}
+    \label{fig:delta-vz-LD2}
+  \end{subfigure}
+  \vfill
+  \begin{subfigure}[b]{\textwidth}
+    \centering
+    \includegraphics[width=200pt]{images/pions/delta_vz_analysis_CxC.pdf}
+    \caption{C}
+    \label{fig:delta-vz-CxC}
+  \end{subfigure}
+  \vfill
+  \begin{subfigure}[b]{\textwidth}
+    \centering
+    \includegraphics[width=200pt]{images/pions/delta_vz_analysis_Cu.pdf}
+    \caption{Cu}
+    \label{fig:delta-vz-Cu}
+  \end{subfigure}
+  \vfill
+  \begin{subfigure}[b]{\textwidth}
+    \centering
+    \includegraphics[width=200pt]{images/pions/delta_vz_analysis_Sn.pdf}
+    \caption{Sn}
+    \label{fig:delta-vz-Sn}
+  \end{subfigure}
+  \caption{$\Delta V_z = V_z(e^-) - V_z(\pi^\pm)$ distributions for each target in outbending polarity, shown separately for $\pi^-$ (left) and $\pi^+$ (right). The Gaussian fits to the core of the distributions are overlaid in red, with the $\pm 3\sigma$ cut boundaries indicated by the vertical dashed lines.}
+  \label{fig:delta-vz-all}
+\end{figure}
+
 \subsection{DC fiducial cuts}
 The same methodology as for the electron DC fiducial cuts is applied for the pion candidate tracks. The resulting profiles for each sector for regions 1, 2, and 3 are shown for the sector average in \cref{fig:DC-fiducial-cut-pion-LD2}, \cref{fig:DC-fiducial-cut-pion-CxC}, and \cref{fig:DC-fiducial-cut-pion-CuSn}, respectively, for the LD2 target.
 
